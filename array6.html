@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body class="w-100 vh-100 p-4">
+    <h1 class="text-center">Information Employee</h1>
+    <div class="w-50 h-auto mx-auto bg-info-subtle p-3 rounded-3 ">
+        <div>
+            <label class=" form-check-label fs-5 fw-medium" for="">ID</label>
+            <input class=" form-control mt-2 py-2 px-3" id="id" type="text" placeholder="Enter employee id">
+        </div>
+        <div>
+            <label class=" form-check-label fs-5 fw-medium" for="">Name</label>
+            <input class=" form-control mt-2 py-2 px-3" id="name" type="text" placeholder="Enter employee name">
+        </div>
+        <div>
+            <label class=" form-check-label fs-5 fw-medium" for="">Gender</label>
+            <input class=" form-control mt-2 py-2 px-3" id="gender" type="text" placeholder="Enter employee gender">
+        </div>
+        <div>
+            <label class=" form-check-label fs-5 fw-medium" for="">Address</label>
+            <input class=" form-control mt-2 py-2 px-3" id="address" type="text" placeholder="Enter employee address">
+        </div>
+        <div>
+            <label class=" form-check-label fs-5 fw-medium" for="">Salary</label>
+            <input class=" form-control mt-2 py-2 px-3" id="salary" type="text" placeholder="Enter employee Salary">
+        </div>
+        <div class=" w-100 mt-3">
+            <button type="button" onclick="Add()" class=" btn btn-success">Add</button>
+            <button type="button" onclick="View()" class=" btn btn-success">View</button>
+            <button type="button" onclick="Search()" class=" btn btn-success">Search</button>
+            <button type="button" onclick="Delete()" class="btn btn-success">Delete</button>
+        </div>
+    </div>
+    <table id="show_emp" class=" table w-50 mx-auto  mt-3">
+       
+    </table>
+</body>
+</html>
+<script src="./data5.js"></script>
